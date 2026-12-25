@@ -25,7 +25,7 @@ The node image and the OS API image hold a copy of the library. A change shows o
 
 ## Operate
 
-1. Read `_komand/declared.json` in the parent to see which address is declared as a 3235.
+1. Read `_komand/declared.json` in the parent to see which address the file declares as a 3235.
 2. Open the Router panel in the OS.
 
 > **CAUTION:** Disconnect sensitive equipment before you close relays.
@@ -56,6 +56,6 @@ The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
 ## Limits
 
-- The unit sends no reply, so no state can be read back.
-- `Close_All` connects every input to every output. Only the hour cycle or a person may send it.
+- The unit sends no reply, so you cannot read back its state.
+- `Close_All` connects every input to every output. Let only the hour cycle or a person send it.
 - Card commands from 2026-11-12 are not in the BIM part yet.
