@@ -38,9 +38,9 @@ The node image and the OS API image hold a copy of the library. A change shows o
 
 The screenshot is the panel template from the BIM part. It shows the status fields and two buttons. The family file `gui/Router.json` also holds the Coax, EDAC and Aux cards.
 
-![The 3235 panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.](../%F0%9F%93%B8Shots/panel-3235.png)
+![The 3235 panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.](../%F0%9F%93%B8Shots/panel-3235.png)
 
-*The 3235 panel template, drawn by the Touch Panel runner from its BIM part. No unit is connected.*
+*The 3235 panel template, drawn by the Touch Panel runner from its BIM part. The picture has no connected unit.*
 
 The red NO BUS mark and the TEMPLATE mark show that the page sends nothing.
 
